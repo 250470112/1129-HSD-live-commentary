@@ -33,11 +33,19 @@
 ### 1. 作为 DSH 插件安装
 
 ```bash
-dsh plugin --profile <你的 profile> add https://github.com/250470112/1129-HSD-live-commentary
+# 先克隆到本地（推荐放在 DSH 以外的地方，方便 git pull 升级）
+git clone https://github.com/250470112/1129-HSD-live-commentary.git
 ```
 
-或者在 DSH 的插件管理界面里填仓库地址安装。安装后本会话里直接出现四个工具：
+然后用 DSH 的插件管理器把它装进 profile（Agent 里直接说「把 E:\Tools\dsh-plugins\hsd-live-commentary 装成插件」也行）：
+
+```
+plugin_manager { action: "install_bundle", target: "<克隆目录的绝对路径>" }
+```
+
+安装后本会话里直接出现四个工具：
 `hsd_lc_status` / `hsd_lc_probe` / `hsd_lc_analyze` / `hsd_lc_render`。
+> 改过 `lib/index.js` 之后要 disable → enable 一次，宿主才会重新加载 Host 半侧。
 
 ### 2. 依赖
 
@@ -53,7 +61,7 @@ pip install sherpa-onnx numpy
 
 模型目录按这个顺序查找：项目文件 `asr.modelDir` → 环境变量 `HSD_LC_ASR_MODEL` →
 `~/.dsh/hsd-live-commentary/config.json` 的 `asrModelDir` → 几个常见安装位置。
-Python 解释器按 `HSD_LC_PYTHON` → `E:\Tools\eac-autocut\venv` → `E:\Tools\Python312` → `python` 顺序找。
+Python 解释器按 `HSD_LC_PYTHON` → 本机几个已知虚拟环境 → `python` 顺序找；要固定版本就设 `HSD_LC_PYTHON`。
 
 先跑一次 `hsd_lc_status` 确认三项都就绪。
 
