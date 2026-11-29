@@ -1,0 +1,32 @@
+{
+  "title": "示例：一条口播的完整配置",
+  "source": "D:\\素材\\2026-11\\口播原片.m4v",
+  "canvas": { "width": 1080, "height": 1920, "fps": 25 },
+  "rotate": "auto",
+  "hero": ["合同无效", "本金能要回", "收益一分没有", "没门"],
+  "keywords": ["赌博", "民法典", "合同无效", "本金", "收益", "止损", "赌债", "违约金"],
+  "style": {
+    "font": "Microsoft YaHei",
+    "size": 90,
+    "outline": 7,
+    "marginV": 470,
+    "keywordSize": 126,
+    "heroSize": 142,
+    "heroWidth": 940,
+    "heroSpacing": 0.26,
+    "heroY": 1150
+  },
+  "bgm": {
+    "path": "D:\\音乐\\背景音乐.mp3",
+    "start": null,
+    "levelDb": -27,
+    "duckDb": 6
+  },
+  "keep": null,
+  "groups": null,
+  "output": {
+    "dir": "D:\\成片",
+    "name": "成片",
+    "sampleSeconds": 16
+  }
+}

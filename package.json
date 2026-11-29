@@ -1,0 +1,55 @@
+{
+  "name": "hsd-live-commentary",
+  "version": "0.1.0",
+  "title": "1129 HSD live commentary",
+  "displayName": "1129 HSD live commentary",
+  "description": "口播成片流水线：竖屏转正 → 语音转写 → 去气口/去重说 → 重点词动画字幕（黄字放大 + 拉开字距大字卡 + 音效）→ 自动截取并压低配乐 → 1080x1920 出片 + SRT。",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "engine",
+    "examples",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/250470112/1129-HSD-live-commentary.git"
+  },
+  "homepage": "https://github.com/250470112/1129-HSD-live-commentary#readme",
+  "bugs": {
+    "url": "https://github.com/250470112/1129-HSD-live-commentary/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "video",
+    "talking-head",
+    "caption",
+    "ffmpeg",
+    "subtitle",
+    "vertical-video"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <1.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/dsh-home-paths": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

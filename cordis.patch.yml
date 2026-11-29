@@ -1,0 +1,6 @@
+# Bundle patch for hsd-live-commentary (1129 HSD live commentary).
+# Mounts the Host half; the four hsd_lc_* tools come from lib/index.js,
+# the pipeline itself lives in engine/ (python) and is spawned by those tools.
+- insert:
+    - id: hsd-live-commentary
+      name: 'hsd-live-commentary'

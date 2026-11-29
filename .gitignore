@@ -1,0 +1,24 @@
+# 本地测试与输出（不入库）
+_test/
+_test_out/
+work/
+*.mp4
+*.m4v
+*.wav
+*.mp3
+*.png
+*.jpg
+*.srt
+*.ass
+!icon.svg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
